@@ -1,0 +1,10 @@
+Encoder_and_Decoder:
+  RoES_Encoder:
+    dim: 64
+    num_blocks: 4
+    heads: 8
+    LayerNorm_type: "WithBias"
+  RoES_Decoder:
+    dim: 64
+    num_blocks: 4
+    heads: 8

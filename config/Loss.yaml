@@ -1,0 +1,21 @@
+Loss:
+  FusionLoss:
+    ssim_data_range: 1.0
+    ssim_channel: 1
+    ssim_window_size: 11
+    ssim_w_ir: 0.5
+    ssim_w_vis: 0.5
+    lambda_grad: 26.7
+    lambda_ssim: 25.6
+    lambda_tv: 16.0
+    lambda_vgg: 3.8
+  RoUP_Loss:
+    lambda_str: 56000
+    lambda_low: 0.003
+    lambda_high: 0.03
+    DecompositionLoss:
+      N_theta: 8
+      delta: 1.0e-7
+    SSIM_Loss:
+      data_range: 255.0
+      channel: 64
