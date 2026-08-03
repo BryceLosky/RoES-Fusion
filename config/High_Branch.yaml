@@ -1,0 +1,10 @@
+High_Branch:
+  Amplitude_Path:
+    num_heads: 8
+  PSA:
+    S: 512
+    N_ang: 2048
+  Polar_Transform:
+    epsilon: 1.0e-8
+    power_law_forward: 0.25
+    power_law_inverse: 4.0

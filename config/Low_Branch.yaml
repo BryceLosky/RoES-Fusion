@@ -1,0 +1,32 @@
+Low_Branch:
+  Low_Frequency_Branch:
+    vssm_config:
+      mode: "org_VMAMBA"
+      dims: [64]
+      depths: [4]
+    in_chans: 128
+    patch_size: 1
+    drop_path_rate: 0.2
+  VMamba:
+    mlp_ratio: 4.0
+    dt_init: "random"
+    dt_scale: 1.0
+    dt_min: 0.001
+    dt_max: 0.1
+    ssm_d_state: 16
+    ssm_dt_rank: "auto"
+    ssm_ratio: 2.0
+    ssm_conv: 3
+    ssm_conv_bias: false
+    forward_type: "v2"
+    patchembed_version: "v2"
+    use_checkpoint: true
+    post_norm: false
+    dimension: "INCREASE"
+    csms6s_mode: "NORMAL"
+    CrossScan:
+      top_k: 1
+      knn: 5
+      alpha: 100
+      k_group: 2
+      division_rate: 16

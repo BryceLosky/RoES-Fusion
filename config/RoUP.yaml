@@ -1,0 +1,10 @@
+RoUP:
+  RoUP_Module:
+    mode: "wavelet"
+    num_step: 4
+    f_ch: 8
+    f_sz: 3
+    dilate: 1
+    num_layers: 2
+  waveletDecomp:
+    c_channels: 64

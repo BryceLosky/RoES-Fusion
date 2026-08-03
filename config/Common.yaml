@@ -1,0 +1,40 @@
+Data:
+  train_ir_path: ""
+  train_vis_path: ""
+  val_ir_path: ""
+  val_vis_path: ""
+  img_size: [128, 128]
+
+Training:
+  Device: "cuda"
+  Seed: 42
+  Workers: 4
+  Main:
+    Run_Name: "RoES_fusion"
+    Output_Dir: "checkpoints"
+    Epochs: 50
+    Batch_Size: 2
+    Gradient_Accumulation_Steps: 9
+    Learning_Rate: 0.0000505
+    Weight_Decay: 0.0001
+    Validation_Interval: 5
+    Loss_Weights:
+      lambda_RoUP: 33.0
+    Resume: false
+    Resume_Checkpoint: "latest"
+    Enable_Rotation_Augmentation: false
+
+Validation:
+  Batch_Size: 1
+  S: 2048
+  N_ang: 4096
+
+Test:
+  ir_path: ""
+  vis_path: ""
+  checkpoint_path: "latest"
+  results_dir: "results"
+  mode: "default"
+  Batch_Size: 1
+  S: 3072
+  N_ang: 3072
